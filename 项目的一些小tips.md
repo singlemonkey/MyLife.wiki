@@ -1,3 +1,39 @@
+### Form表单布局
+Form表单使用flex布局，父级div添加form class,每行添加row class，input与label裹在一个group中。具体代码如下所示：
+`<div class="modal-body form">
+                <div class="row">
+                    <div class="group">
+                        <label>名称</label>
+                        <div class="input-wrap">
+                            <input type="text" class="input" id="wishName" />
+                        </div>
+                    </div>
+                    <div class="group">
+                        <label>价格</label>
+                        <div class="input-wrap">
+                            <input type="number" class="input" id="wishPrice" />
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="group">
+                        <label>用途</label>
+                        <div class="input-wrap" style="flex:9">
+                            <textarea class="input" id="wishPurpose" ></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="group">
+                        <label>需求度</label>
+                        <div class="input-wrap"  style="flex:9">
+                            <div id="raty"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>`
+
+
 ### iconfont字体
 
 在页面中引入以下文件：
